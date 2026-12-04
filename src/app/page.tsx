@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import { CtaButton } from '@/components/cta-button';
+import { FaqCardChevron } from '@/components/faq-list';
 import { siteConfig } from '@/lib/site-config';
 
 export default function Home() {
@@ -25,14 +26,6 @@ export default function Home() {
             no tryouts, just drop in and play!
           </p>
           <div className="flex w-full flex-col items-center gap-4 pt-2">
-            <CtaButton
-              href={siteConfig.links.event}
-              icon="🏆"
-              variant="primary"
-              external
-            >
-              Goals for Good
-            </CtaButton>
             <CtaButton
               href={siteConfig.social.instagram}
               icon="📸"
@@ -69,6 +62,20 @@ export default function Home() {
               Sign Waiver
             </CtaButton>
           </div>
+          <details className="group w-full max-w-lg">
+            <summary className="text-ink flex cursor-pointer list-none items-center justify-center gap-2 text-lg font-bold marker:content-none">
+              About the games
+              <FaqCardChevron />
+            </summary>
+            <p className="text-warm-gray mt-2.5 text-lg leading-relaxed">
+              Games run every Saturday morning from 10am to noon in Austin. The
+              field changes week to week, so check Instagram for the location.
+              Play is free and runs on donations. We use modified women&apos;s
+              rules with safe shooting and controlled checking. No gear
+              required: bring cleats and a stick if you have them, or DM us
+              ahead of time to borrow a loaner stick.
+            </p>
+          </details>
         </div>
       </div>
     </>

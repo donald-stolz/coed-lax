@@ -36,7 +36,7 @@ const tools: WebMcpTool[] = [
   {
     name: 'get_join_info',
     description:
-      'Returns the links a player needs to join Coed Lax ATX pickup lacrosse in Austin, TX: liability waiver, rules doc, current event, store, and Instagram (where the field for each game is posted).',
+      'Returns the links a player needs to join Coed Lax ATX pickup lacrosse in Austin, TX: liability waiver, rules doc, store, and Instagram (where the field for each game is posted).',
     inputSchema: { type: 'object', properties: {} },
     annotations: { readOnlyHint: true },
     execute: async () =>
@@ -46,7 +46,6 @@ const tools: WebMcpTool[] = [
         areaServed: siteConfig.areaServed,
         waiver: siteConfig.links.waiver,
         rules: siteConfig.links.rules,
-        event: `${siteConfig.url}${siteConfig.links.event}`,
         store: siteConfig.links.store,
         instagram: siteConfig.social.instagram,
         faq: `${siteConfig.url}/faq`,
