@@ -4,6 +4,7 @@ import { Analytics } from '@vercel/analytics/next';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 import { JsonLd } from '@/components/json-ld';
 import { PhotoWall } from '@/components/photo-wall';
+import { WebMcpTools } from '@/components/webmcp-tools';
 import { siteConfig } from '@/lib/site-config';
 import './globals.css';
 
@@ -75,6 +76,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
         <div className="relative z-10 mx-auto flex w-full max-w-xl flex-1 flex-col px-6 py-16 sm:px-16">
           {children}
         </div>
+        <WebMcpTools />
         <Analytics />
         <SpeedInsights />
       </body>
